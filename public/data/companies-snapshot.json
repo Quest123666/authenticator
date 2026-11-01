@@ -1,0 +1,459 @@
+{
+  "source": "Companies Market Cap",
+  "sourceUrl": "https://companiesmarketcap.com/",
+  "metric": "Market cap",
+  "period": "Global",
+  "updatedAt": "2027-01-02T15:31:41.482Z",
+  "models": [
+    {
+      "rank": 1,
+      "name": "Apple",
+      "creator": "AAPL · USA",
+      "display": "$4.902 T",
+      "score": 4902140510208,
+      "delta": "-0.78%",
+      "url": "https://companiesmarketcap.com/apple/overview/"
+    },
+    {
+      "rank": 12,
+      "name": "Alphabet (Google)",
+      "creator": "GOOG · USA",
+      "display": "$3.413 T",
+      "score": 3413797765120,
+      "delta": "-0.26%",
+      "url": "https://companiesmarketcap.com/alphabet-google/overview/"
+    },
+    {
+      "rank": 13,
+      "name": "Microsoft",
+      "creator": "MSFT · USA",
+      "display": "$3.396 T",
+      "score": 3396072898560,
+      "delta": "-1.05%",
+      "url": "https://companiesmarketcap.com/microsoft/overview/"
+    },
+    {
+      "rank": 4,
+      "name": "NVIDIA",
+      "creator": "NVDA · USA",
+      "display": "$3.236 T",
+      "score": 3236400201728,
+      "delta": "-1.33%",
+      "url": "https://companiesmarketcap.com/nvidia/overview/"
+    },
+    {
+      "rank": 5,
+      "name": "Amazon",
+      "creator": "AMZN · USA",
+      "display": "$2.919 T",
+      "score": 2919763279872,
+      "delta": "-0.67%",
+      "url": "https://companiesmarketcap.com/amazon/overview/"
+    },
+    {
+      "rank": 6,
+      "name": "SpaceX",
+      "creator": "SPCX · USA",
+      "display": "$2.068 T",
+      "score": 2068939276288,
+      "delta": "+0.89%",
+      "url": "https://companiesmarketcap.com/spacex/overview/"
+    },
+    {
+      "rank": 7,
+      "name": "Anthropic",
+      "creator": "ANT · USA",
+      "display": "$1.934 T",
+      "score": 1934153220096,
+      "delta": "-5.65%",
+      "url": "https://companiesmarketcap.com/anthropic/marketcap/"
+    },
+    {
+      "rank": 8,
+      "name": "Broadcom",
+      "creator": "AVGO · USA",
+      "display": "$1.850 T",
+      "score": 1850681327616,
+      "delta": "-1.74%",
+      "url": "https://companiesmarketcap.com/broadcom/overview/"
+    },
+    {
+      "rank": 9,
+      "name": "Meta Platforms (Facebook)",
+      "creator": "META · USA",
+      "display": "$1.797 T",
+      "score": 1797369888768,
+      "delta": "-0.29%",
+      "url": "https://companiesmarketcap.com/meta-platforms/overview/"
+    },
+    {
+      "rank": 110,
+      "name": "Saudi Aramco",
+      "creator": "2222.SR · S. Arabia",
+      "display": "$1.760 T",
+      "score": 1760801981505,
+      "delta": "+0.61%",
+      "url": "https://companiesmarketcap.com/saudi-aramco/overview/"
+    },
+    {
+      "rank": 111,
+      "name": "TSMC",
+      "creator": "TSM · Taiwan",
+      "display": "$1.758 T",
+      "score": 1758681104384,
+      "delta": "-0.67%",
+      "url": "https://companiesmarketcap.com/tsmc/overview/"
+    },
+    {
+      "rank": 12,
+      "name": "Tesla",
+      "creator": "TSLA · USA",
+      "display": "$1.541 T",
+      "score": 1541536088064,
+      "delta": "+0.63%",
+      "url": "https://companiesmarketcap.com/tesla/overview/"
+    },
+    {
+      "rank": 13,
+      "name": "Berkshire Hathaway",
+      "creator": "BRK-B · USA",
+      "display": "$1.247 T",
+      "score": 1247114035200,
+      "delta": "-0.74%",
+      "url": "https://companiesmarketcap.com/berkshire-hathaway/overview/"
+    },
+    {
+      "rank": 14,
+      "name": "Eli Lilly",
+      "creator": "LLY · USA",
+      "display": "$1.181 T",
+      "score": 1181778182144,
+      "delta": "-0.93%",
+      "url": "https://companiesmarketcap.com/eli-lilly/overview/"
+    },
+    {
+      "rank": 15,
+      "name": "Walmart",
+      "creator": "WMT · USA",
+      "display": "$975.63 B",
+      "score": 975634694144,
+      "delta": "-0.07%",
+      "url": "https://companiesmarketcap.com/walmart/overview/"
+    },
+    {
+      "rank": 16,
+      "name": "Samsung",
+      "creator": "005930.KS · S. Korea",
+      "display": "$864.29 B",
+      "score": 864297799405,
+      "delta": "-2.76%",
+      "url": "https://companiesmarketcap.com/samsung/overview/"
+    },
+    {
+      "rank": 117,
+      "name": "JPMorgan Chase",
+      "creator": "JPM · USA",
+      "display": "$810.73 B",
+      "score": 810731044864,
+      "delta": "-0.95%",
+      "url": "https://companiesmarketcap.com/jp-morgan-chase/overview/"
+    },
+    {
+      "rank": 118,
+      "name": "Visa",
+      "creator": "V · USA",
+      "display": "$809.55 B",
+      "score": 809553231872,
+      "delta": "-2.00%",
+      "url": "https://companiesmarketcap.com/visa/overview/"
+    },
+    {
+      "rank": 119,
+      "name": "AMD",
+      "creator": "AMD · USA",
+      "display": "$771.87 B",
+      "score": 771872915456,
+      "delta": "-1.41%",
+      "url": "https://companiesmarketcap.com/amd/overview/"
+    },
+    {
+      "rank": 120,
+      "name": "Micron Technology",
+      "creator": "MU · USA",
+      "display": "$768.87 B",
+      "score": 768879427584,
+      "delta": "-2.61%",
+      "url": "https://companiesmarketcap.com/micron-technology/overview/"
+    },
+    {
+      "rank": 21,
+      "name": "Exxon Mobil",
+      "creator": "XOM · USA",
+      "display": "$667.89 B",
+      "score": 667891073024,
+      "delta": "+1.19%",
+      "url": "https://companiesmarketcap.com/exxon-mobil/overview/"
+    },
+    {
+      "rank": 22,
+      "name": "Johnson & Johnson",
+      "creator": "JNJ · USA",
+      "display": "$618.89 B",
+      "score": 618895376384,
+      "delta": "-0.33%",
+      "url": "https://companiesmarketcap.com/johnson-and-johnson/overview/"
+    },
+    {
+      "rank": 23,
+      "name": "SK Hynix",
+      "creator": "000660.KS · S. Korea",
+      "display": "$597.38 B",
+      "score": 597388285785,
+      "delta": "-2.85%",
+      "url": "https://companiesmarketcap.com/sk-hynix/overview/"
+    },
+    {
+      "rank": 24,
+      "name": "Mastercard",
+      "creator": "MA · USA",
+      "display": "$578.11 B",
+      "score": 578112454656,
+      "delta": "-1.91%",
+      "url": "https://companiesmarketcap.com/mastercard/overview/"
+    },
+    {
+      "rank": 25,
+      "name": "Cisco",
+      "creator": "CSCO · USA",
+      "display": "$529.51 B",
+      "score": 529510203392,
+      "delta": "-2.23%",
+      "url": "https://companiesmarketcap.com/cisco/overview/"
+    },
+    {
+      "rank": 26,
+      "name": "ASML",
+      "creator": "ASML · Netherlands",
+      "display": "$521.96 B",
+      "score": 521967403008,
+      "delta": "-0.98%",
+      "url": "https://companiesmarketcap.com/asml/overview/"
+    },
+    {
+      "rank": 27,
+      "name": "AbbVie",
+      "creator": "ABBV · USA",
+      "display": "$513.98 B",
+      "score": 513987444736,
+      "delta": "-0.41%",
+      "url": "https://companiesmarketcap.com/abbvie/overview/"
+    },
+    {
+      "rank": 28,
+      "name": "Palantir",
+      "creator": "PLTR · USA",
+      "display": "$507.29 B",
+      "score": 507295596544,
+      "delta": "-1.12%",
+      "url": "https://companiesmarketcap.com/palantir/overview/"
+    },
+    {
+      "rank": 29,
+      "name": "Costco",
+      "creator": "COST · USA",
+      "display": "$466.56 B",
+      "score": 466569887744,
+      "delta": "-0.23%",
+      "url": "https://companiesmarketcap.com/costco/overview/"
+    },
+    {
+      "rank": 30,
+      "name": "China Construction Bank",
+      "creator": "601939.SS · China",
+      "display": "$458.38 B",
+      "score": 458389357334,
+      "delta": "-1.52%",
+      "url": "https://companiesmarketcap.com/china-construction-bank/overview/"
+    },
+    {
+      "rank": 231,
+      "name": "Agricultural Bank of China",
+      "creator": "601288.SS · China",
+      "display": "$429.32 B",
+      "score": 429323926085,
+      "delta": "-2.15%",
+      "url": "https://companiesmarketcap.com/agricultural-bank-of-china/overview/"
+    },
+    {
+      "rank": 132,
+      "name": "Palo Alto Networks",
+      "creator": "PANW · USA",
+      "display": "$422.13 B",
+      "score": 422133563392,
+      "delta": "-1.67%",
+      "url": "https://companiesmarketcap.com/palo-alto-networks/overview/"
+    },
+    {
+      "rank": 133,
+      "name": "Chevron",
+      "creator": "CVX · USA",
+      "display": "$421.21 B",
+      "score": 421217107968,
+      "delta": "+1.29%",
+      "url": "https://companiesmarketcap.com/chevron/overview/"
+    },
+    {
+      "rank": 134,
+      "name": "Tencent",
+      "creator": "TCEHY · China",
+      "display": "$402.42 B",
+      "score": 402420150000,
+      "delta": "+0.09%",
+      "url": "https://companiesmarketcap.com/tencent/overview/"
+    },
+    {
+      "rank": 135,
+      "name": "Coca-Cola",
+      "creator": "KO · USA",
+      "display": "$401.10 B",
+      "score": 401109352448,
+      "delta": "-0.92%",
+      "url": "https://companiesmarketcap.com/coca-cola/overview/"
+    },
+    {
+      "rank": 36,
+      "name": "Procter & Gamble",
+      "creator": "PG · USA",
+      "display": "$400.11 B",
+      "score": 400118906880,
+      "delta": "-0.70%",
+      "url": "https://companiesmarketcap.com/procter-and-gamble/overview/"
+    },
+    {
+      "rank": 37,
+      "name": "CXMT",
+      "creator": "688825.SS · China",
+      "display": "$387.36 B",
+      "score": 387368770476,
+      "delta": "+1.25%",
+      "url": "https://companiesmarketcap.com/cxmt/marketcap/"
+    },
+    {
+      "rank": 138,
+      "name": "ICBC",
+      "creator": "1398.HK · China",
+      "display": "$382.24 B",
+      "score": 382249439225,
+      "delta": "+0.62%",
+      "url": "https://companiesmarketcap.com/icbc/overview/"
+    },
+    {
+      "rank": 139,
+      "name": "Roche",
+      "creator": "RO.SW · Switzerland",
+      "display": "$380.00 B",
+      "score": 380002477553,
+      "delta": "",
+      "url": "https://companiesmarketcap.com/roche/overview/"
+    },
+    {
+      "rank": 40,
+      "name": "General Electric",
+      "creator": "GE · USA",
+      "display": "$352.33 B",
+      "score": 352331661312,
+      "delta": "-2.98%",
+      "url": "https://companiesmarketcap.com/general-electric/overview/"
+    },
+    {
+      "rank": 41,
+      "name": "Oracle",
+      "creator": "ORCL · USA",
+      "display": "$348.60 B",
+      "score": 348604203008,
+      "delta": "-2.10%",
+      "url": "https://companiesmarketcap.com/oracle/overview/"
+    },
+    {
+      "rank": 42,
+      "name": "Merck",
+      "creator": "MRK · USA",
+      "display": "$338.70 B",
+      "score": 338700107776,
+      "delta": "+0.14%",
+      "url": "https://companiesmarketcap.com/merck/overview/"
+    },
+    {
+      "rank": 43,
+      "name": "Bank of China",
+      "creator": "601988.SS · China",
+      "display": "$336.04 B",
+      "score": 336046473200,
+      "delta": "-1.56%",
+      "url": "https://companiesmarketcap.com/bank-of-china/overview/"
+    },
+    {
+      "rank": 44,
+      "name": "Bank of America",
+      "creator": "BAC · USA",
+      "display": "$320.79 B",
+      "score": 320790724608,
+      "delta": "-0.45%",
+      "url": "https://companiesmarketcap.com/bank-of-america/overview/"
+    },
+    {
+      "rank": 45,
+      "name": "Home Depot",
+      "creator": "HD · USA",
+      "display": "$319.17 B",
+      "score": 319173001216,
+      "delta": "-1.43%",
+      "url": "https://companiesmarketcap.com/home-depot/overview/"
+    },
+    {
+      "rank": 46,
+      "name": "UnitedHealth",
+      "creator": "UNH · USA",
+      "display": "$313.69 B",
+      "score": 313697501184,
+      "delta": "+0.17%",
+      "url": "https://companiesmarketcap.com/united-health/overview/"
+    },
+    {
+      "rank": 47,
+      "name": "Intel",
+      "creator": "INTC · USA",
+      "display": "$295.08 B",
+      "score": 295088783360,
+      "delta": "-1.86%",
+      "url": "https://companiesmarketcap.com/intel/overview/"
+    },
+    {
+      "rank": 48,
+      "name": "Kweichow Moutai",
+      "creator": "600519.SS · China",
+      "display": "$294.56 B",
+      "score": 294565612879,
+      "delta": "",
+      "url": "https://companiesmarketcap.com/kweichow-moutai/overview/"
+    },
+    {
+      "rank": 49,
+      "name": "Arista Networks",
+      "creator": "ANET · USA",
+      "display": "$288.08 B",
+      "score": 288081018880,
+      "delta": "-2.24%",
+      "url": "https://companiesmarketcap.com/arista-networks/overview/"
+    },
+    {
+      "rank": 50,
+      "name": "Philip Morris International",
+      "creator": "PM · USA",
+      "display": "$286.40 B",
+      "score": 286402969600,
+      "delta": "-0.40%",
+      "url": "https://companiesmarketcap.com/philip-morris/overview/"
+    }
+  ]
+}

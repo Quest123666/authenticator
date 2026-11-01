@@ -1,0 +1,170 @@
+{
+  "source": "Arena Agent",
+  "sourceUrl": "https://arena.ai/leaderboard/agent",
+  "metric": "Net Improvement",
+  "updatedAt": "2027-01-02T13:07:15.433Z",
+  "sourcePublishDate": "2026-12-28",
+  "dataset": "lmarena-ai/leaderboard-dataset (agent/latest)",
+  "models": [
+    {
+      "rank": 1,
+      "name": "Claude Fable 5.2 (Max)",
+      "creator": "Anthropic",
+      "score": 34.16,
+      "display": "34.16",
+      "url": "https://arena.ai/leaderboard/agent"
+    },
+    {
+      "rank": 2,
+      "name": "GPT-6.3 Astra (Max)",
+      "creator": "OpenAI",
+      "score": 29.54,
+      "display": "29.54",
+      "url": "https://arena.ai/leaderboard/agent"
+    },
+    {
+      "rank": 3,
+      "name": "Claude Opus 5.5 (Max)",
+      "creator": "Anthropic",
+      "score": 28.41,
+      "display": "28.41",
+      "url": "https://arena.ai/leaderboard/agent"
+    },
+    {
+      "rank": 4,
+      "name": "Claude Opus 5.6 (High)",
+      "creator": "Anthropic",
+      "score": 28.05,
+      "display": "28.05",
+      "url": "https://arena.ai/leaderboard/agent"
+    },
+    {
+      "rank": 5,
+      "name": "Claude Sonnet 5.6 (Max)",
+      "creator": "Anthropic",
+      "score": 25.01,
+      "display": "25.01",
+      "url": "https://arena.ai/leaderboard/agent"
+    },
+    {
+      "rank": 6,
+      "name": "Gemini 4 Neon (xHigh)",
+      "creator": "Google",
+      "score": 23.7,
+      "display": "23.70",
+      "url": "https://arena.ai/leaderboard/agent"
+    },
+    {
+      "rank": 7,
+      "name": "Gemini 4 Carbon (High)",
+      "creator": "Google",
+      "score": 21.39,
+      "display": "21.39",
+      "url": "https://arena.ai/leaderboard/agent"
+    },
+    {
+      "rank": 8,
+      "name": "GPT-6.3 Astra (Medium)",
+      "creator": "OpenAI",
+      "score": 20.93,
+      "display": "20.93",
+      "url": "https://arena.ai/leaderboard/agent"
+    },
+    {
+      "rank": 9,
+      "name": "Claude Sonnet 5.5 (Max)",
+      "creator": "Anthropic",
+      "score": 20.86,
+      "display": "20.86",
+      "url": "https://arena.ai/leaderboard/agent"
+    },
+    {
+      "rank": 10,
+      "name": "Gemini Helium (xHigh)",
+      "creator": "Google",
+      "score": 18.44,
+      "display": "18.44",
+      "url": "https://arena.ai/leaderboard/agent"
+    },
+    {
+      "rank": 11,
+      "name": "Claude Opus 5.5 (High)",
+      "creator": "Anthropic",
+      "score": 18.28,
+      "display": "18.28",
+      "url": "https://arena.ai/leaderboard/agent"
+    },
+    {
+      "rank": 12,
+      "name": "Gemini 4 Hydrogen (xHigh)",
+      "creator": "Google",
+      "score": 16.6,
+      "display": "16.60",
+      "url": "https://arena.ai/leaderboard/agent"
+    },
+    {
+      "rank": 13,
+      "name": "GPT-6 Astra (Max)",
+      "creator": "OpenAI",
+      "score": 15.64,
+      "display": "15.64",
+      "url": "https://arena.ai/leaderboard/agent"
+    },
+    {
+      "rank": 14,
+      "name": "Claude Fable 5.1 (Max)",
+      "creator": "Anthropic",
+      "score": 15.14,
+      "display": "15.14",
+      "url": "https://arena.ai/leaderboard/agent"
+    },
+    {
+      "rank": 15,
+      "name": "GPT-6.2 Astra (Max)",
+      "creator": "OpenAI",
+      "score": 14.77,
+      "display": "14.77",
+      "url": "https://arena.ai/leaderboard/agent"
+    },
+    {
+      "rank": 16,
+      "name": "GPT-6.1 Sol (Max)",
+      "creator": "OpenAI",
+      "score": 13.88,
+      "display": "13.88",
+      "url": "https://arena.ai/leaderboard/agent"
+    },
+    {
+      "rank": 17,
+      "name": "GPT-6.1 Terra (Max)",
+      "creator": "OpenAI",
+      "score": 13.75,
+      "display": "13.75",
+      "url": "https://arena.ai/leaderboard/agent"
+    },
+    {
+      "rank": 18,
+      "name": "Gemini 4 Argon (High)",
+      "creator": "Google",
+      "score": 12.61,
+      "display": "12.61",
+      "url": "https://arena.ai/leaderboard/agent"
+    },
+    {
+      "rank": 19,
+      "name": "Kimi K3.2 Flash (Max)",
+      "creator": "Moonshot AI",
+      "score": 12.52,
+      "display": "12.52",
+      "url": "https://arena.ai/leaderboard/agent"
+    },
+    {
+      "rank": 20,
+      "name": "MiniMax-M4",
+      "creator": "MiniMax",
+      "score": 12.12,
+      "display": "12.12",
+      "url": "https://arena.ai/leaderboard/agent"
+    }
+  ]
+}
