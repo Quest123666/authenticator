@@ -2,7 +2,7 @@
   "source": "Artificial Analysis",
   "sourceUrl": "https://artificialanalysis.ai/zh/models#intelligence",
   "metric": "Intelligence Index",
-  "updatedAt": "2026-11-29T23:44:25.647Z",
+  "updatedAt": "2026-11-30T06:32:25.803Z",
   "models": [
     {
       "rank": 1,
@@ -158,11 +158,11 @@
     },
     {
       "rank": 20,
-      "name": "Inkling 2 Small",
-      "creator": "Thinking Machines",
-      "score": 30.7,
+      "name": "ERNIE 5.5 Flash Preview",
+      "creator": "Baidu",
+      "score": 31.3,
       "display": "31",
-      "url": "https://artificialanalysis.ai/models/inkling-2-small"
+      "url": "https://artificialanalysis.ai/models/ernie-5-5-flash"
     }
   ]
 }
