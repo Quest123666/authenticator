@@ -3,24 +3,24 @@
   "sourceUrl": "https://openrouter.ai/rankings#leaderboard-table",
   "metric": "Tokens processed",
   "period": "This Week",
-  "updatedAt": "2026-12-02T01:23:29.423Z",
+  "updatedAt": "2026-12-03T06:23:18.765Z",
   "models": [
     {
       "rank": 1,
       "name": "DeepSeek V4.1 Flash 1017",
       "creator": "DeepSeek",
-      "display": "111T",
-      "score": 111,
-      "delta": "+59%",
+      "display": "110T",
+      "score": 110,
+      "delta": "+49%",
       "url": "https://openrouter.ai/rankings#leaderboard-table"
     },
     {
       "rank": 2,
       "name": "Hy4 flash",
       "creator": "Tencent",
-      "display": "20.7T",
-      "score": 20.7,
-      "delta": "-28%",
+      "display": "18.7T",
+      "score": 18.7,
+      "delta": "-42%",
       "url": "https://openrouter.ai/rankings#leaderboard-table"
     },
     {
@@ -29,7 +29,7 @@
       "creator": "DeepSeek",
       "display": "13.2T",
       "score": 13.2,
-      "delta": "-11%",
+      "delta": "-8%",
       "url": "https://openrouter.ai/rankings#leaderboard-table"
     },
     {
@@ -43,56 +43,56 @@
     },
     {
       "rank": 5,
-      "name": "GPT-6 Luna",
-      "creator": "OpenAI",
-      "display": "7.19T",
-      "score": 7.19,
-      "delta": "-12%",
+      "name": "Claude Opus 5.5",
+      "creator": "Anthropic",
+      "display": "7.31T",
+      "score": 7.31,
+      "delta": "+13%",
       "url": "https://openrouter.ai/rankings#leaderboard-table"
     },
     {
       "rank": 6,
-      "name": "Claude Opus 5.5",
-      "creator": "Anthropic",
-      "display": "7.1T",
-      "score": 7.1,
-      "delta": "+10%",
+      "name": "GPT-6 Luna",
+      "creator": "OpenAI",
+      "display": "7.19T",
+      "score": 7.19,
+      "delta": "-8%",
       "url": "https://openrouter.ai/rankings#leaderboard-table"
     },
     {
       "rank": 7,
       "name": "MiniMax M3.1 Flash",
       "creator": "MiniMax",
-      "display": "4.95T",
-      "score": 4.95,
-      "delta": "+8%",
+      "display": "4.9T",
+      "score": 4.9,
+      "delta": "+4%",
       "url": "https://openrouter.ai/rankings#leaderboard-table"
     },
     {
       "rank": 8,
-      "name": "GLM 5.3",
-      "creator": "z-ai",
-      "display": "4.48T",
-      "score": 4.48,
-      "delta": "+19%",
+      "name": "Kimi K3.1 Pro",
+      "creator": "Moonshot AI",
+      "display": "4.49T",
+      "score": 4.49,
+      "delta": "+3%",
       "url": "https://openrouter.ai/rankings#leaderboard-table"
     },
     {
       "rank": 9,
-      "name": "Kimi K3.1 Pro",
-      "creator": "Moonshot AI",
-      "display": "4.37T",
-      "score": 4.37,
-      "delta": "0%",
+      "name": "GLM 5.3",
+      "creator": "z-ai",
+      "display": "4.49T",
+      "score": 4.49,
+      "delta": "+17%",
       "url": "https://openrouter.ai/rankings#leaderboard-table"
     },
     {
       "rank": 10,
-      "name": "Nemotron 3 Ultra (free)",
-      "creator": "NVIDIA",
-      "display": "4.33T",
-      "score": 4.33,
-      "delta": "+4%",
+      "name": "Gemini 4 Neon",
+      "creator": "Google",
+      "display": "4.4T",
+      "score": 4.4,
+      "delta": "+261%",
       "url": "https://openrouter.ai/rankings#leaderboard-table"
     }
   ]
