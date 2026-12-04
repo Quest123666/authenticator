@@ -2,7 +2,7 @@
   "source": "Artificial Analysis",
   "sourceUrl": "https://artificialanalysis.ai/zh/models#intelligence",
   "metric": "Intelligence Index",
-  "updatedAt": "2026-12-04T07:33:42.727Z",
+  "updatedAt": "2026-12-04T20:23:36.444Z",
   "models": [
     {
       "rank": 1,
@@ -86,6 +86,14 @@
     },
     {
       "rank": 11,
+      "name": "MiniMax-M4",
+      "creator": "MiniMax",
+      "score": 46.7,
+      "display": "47",
+      "url": "https://artificialanalysis.ai/models/minimax-m4"
+    },
+    {
+      "rank": 12,
       "name": "Kimi K3.1 Pro",
       "creator": "Kimi",
       "score": 46.6,
@@ -93,7 +101,7 @@
       "url": "https://artificialanalysis.ai/models/kimi-k3-1-pro"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "Muse Wonder (Max)",
       "creator": "Meta",
       "score": 43.7,
@@ -101,7 +109,7 @@
       "url": "https://artificialanalysis.ai/models/muse-wonder"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "Qwen4 Max",
       "creator": "Alibaba",
       "score": 42.8,
@@ -109,7 +117,15 @@
       "url": "https://artificialanalysis.ai/models/qwen4-max"
     },
     {
-      "rank": 14,
+      "rank": 15,
+      "name": "GLM-5.4 (Max)",
+      "creator": "Z AI",
+      "score": 41.7,
+      "display": "42",
+      "url": "https://artificialanalysis.ai/models/glm-5-4"
+    },
+    {
+      "rank": 16,
       "name": "Step 5",
       "creator": "StepFun",
       "score": 40.4,
@@ -117,7 +133,7 @@
       "url": "https://artificialanalysis.ai/models/step-5"
     },
     {
-      "rank": 15,
+      "rank": 17,
       "name": "Amazon Ergo",
       "creator": "Amazon",
       "score": 38,
@@ -125,7 +141,7 @@
       "url": "https://artificialanalysis.ai/models/amazon-ergo"
     },
     {
-      "rank": 16,
+      "rank": 18,
       "name": "Claude Haiku 5.5 (Max)",
       "creator": "Anthropic",
       "score": 36.5,
@@ -133,7 +149,7 @@
       "url": "https://artificialanalysis.ai/models/claude-haiku-5-5"
     },
     {
-      "rank": 17,
+      "rank": 19,
       "name": "Muse Ember (Max)",
       "creator": "Meta",
       "score": 36.1,
@@ -141,28 +157,12 @@
       "url": "https://artificialanalysis.ai/models/muse-ember"
     },
     {
-      "rank": 18,
+      "rank": 20,
       "name": "Grok 4.7 (Xhigh)",
       "creator": "SpaceXAI",
       "score": 35.4,
       "display": "35",
       "url": "https://artificialanalysis.ai/models/grok-4-7"
-    },
-    {
-      "rank": 19,
-      "name": "Tencent Hy4",
-      "creator": "Tencent",
-      "score": 34.6,
-      "display": "35",
-      "url": "https://artificialanalysis.ai/models/tencent-hy4"
-    },
-    {
-      "rank": 20,
-      "name": "DeepSeek V4.1 Flash 1017 (Max)",
-      "creator": "DeepSeek",
-      "score": 32.4,
-      "display": "32",
-      "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017"
     }
   ]
 }
