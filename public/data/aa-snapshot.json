@@ -2,7 +2,7 @@
   "source": "Artificial Analysis",
   "sourceUrl": "https://artificialanalysis.ai/zh/models#intelligence",
   "metric": "Intelligence Index",
-  "updatedAt": "2026-12-08T01:23:43.846Z",
+  "updatedAt": "2026-12-08T17:44:37.984Z",
   "models": [
     {
       "rank": 1,
@@ -126,6 +126,14 @@
     },
     {
       "rank": 16,
+      "name": "Muse Ember 1.1 (Max)",
+      "creator": "Meta",
+      "score": 40.8,
+      "display": "41",
+      "url": "https://artificialanalysis.ai/models/muse-ember-1-1"
+    },
+    {
+      "rank": 17,
       "name": "Step 5",
       "creator": "StepFun",
       "score": 40.4,
@@ -133,7 +141,7 @@
       "url": "https://artificialanalysis.ai/models/step-5"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "Amazon Ergo",
       "creator": "Amazon",
       "score": 38,
@@ -141,20 +149,12 @@
       "url": "https://artificialanalysis.ai/models/amazon-ergo"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "Claude Haiku 5.5 (Max)",
       "creator": "Anthropic",
       "score": 36.5,
       "display": "37",
       "url": "https://artificialanalysis.ai/models/claude-haiku-5-5"
-    },
-    {
-      "rank": 19,
-      "name": "Muse Ember (Max)",
-      "creator": "Meta",
-      "score": 36.1,
-      "display": "36",
-      "url": "https://artificialanalysis.ai/models/muse-ember"
     },
     {
       "rank": 20,
