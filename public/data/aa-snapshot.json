@@ -2,7 +2,7 @@
   "source": "Artificial Analysis",
   "sourceUrl": "https://artificialanalysis.ai/zh/models#intelligence",
   "metric": "Intelligence Index",
-  "updatedAt": "2026-12-07T06:32:56.851Z",
+  "updatedAt": "2026-12-08T01:23:43.846Z",
   "models": [
     {
       "rank": 1,
@@ -86,7 +86,7 @@
     },
     {
       "rank": 11,
-      "name": "MiniMax-M4",
+      "name": "MiniMax-M4 (Max)",
       "creator": "MiniMax",
       "score": 46.7,
       "display": "47",
