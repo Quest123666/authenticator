@@ -2,7 +2,7 @@
   "source": "Artificial Analysis",
   "sourceUrl": "https://artificialanalysis.ai/zh/models#intelligence",
   "metric": "Intelligence Index",
-  "updatedAt": "2026-12-11T08:56:34.481Z",
+  "updatedAt": "2026-12-12T05:14:41.568Z",
   "models": [
     {
       "rank": 1,
@@ -14,11 +14,11 @@
     },
     {
       "rank": 2,
-      "name": "GPT-6.2 Astra (Max)",
+      "name": "GPT-6.3 Astra (Max)",
       "creator": "OpenAI",
-      "score": 62.2,
-      "display": "62",
-      "url": "https://artificialanalysis.ai/models/gpt-6-2-astra"
+      "score": 64,
+      "display": "64",
+      "url": "https://artificialanalysis.ai/models/gpt-6-3-astra"
     },
     {
       "rank": 3,

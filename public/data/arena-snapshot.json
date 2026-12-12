@@ -2,7 +2,7 @@
   "source": "Arena Agent",
   "sourceUrl": "https://arena.ai/leaderboard/agent",
   "metric": "Net Improvement",
-  "updatedAt": "2026-12-11T08:56:34.718Z",
+  "updatedAt": "2026-12-12T05:14:41.793Z",
   "sourcePublishDate": "2026-12-10",
   "dataset": "lmarena-ai/leaderboard-dataset (agent/latest)",
   "models": [
