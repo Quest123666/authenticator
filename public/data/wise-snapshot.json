@@ -2,7 +2,7 @@
   "source": "Wise",
   "sourceUrl": "https://wise.com/zh-cn/currency-converter/",
   "base": "USD",
-  "updatedAt": "2026-12-19T16:36:28.328Z",
+  "updatedAt": "2026-12-19T20:55:30.205Z",
   "note": "USD 基准快照；其他币种通过交叉汇率换算",
   "rates": {
     "USD": 1,
