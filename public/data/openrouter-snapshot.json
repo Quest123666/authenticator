@@ -3,14 +3,14 @@
   "sourceUrl": "https://openrouter.ai/rankings#leaderboard-table",
   "metric": "Tokens processed",
   "period": "This Week",
-  "updatedAt": "2026-12-20T21:09:31.189Z",
+  "updatedAt": "2026-12-21T04:15:26.526Z",
   "models": [
     {
       "rank": 1,
       "name": "DeepSeek V4.1 Flash 1214",
       "creator": "DeepSeek",
-      "display": "98.3T",
-      "score": 98.3,
+      "display": "110T",
+      "score": 110,
       "delta": "new",
       "url": "https://openrouter.ai/rankings#leaderboard-table"
     },
@@ -18,44 +18,44 @@
       "rank": 2,
       "name": "DeepSeek V4.1 Flash 1017",
       "creator": "DeepSeek",
-      "display": "58.1T",
-      "score": 58.1,
-      "delta": "-27%",
+      "display": "50.7T",
+      "score": 50.7,
+      "delta": "-40%",
       "url": "https://openrouter.ai/rankings#leaderboard-table"
     },
     {
       "rank": 3,
-      "name": "Muse Ember 1.1 (free)",
-      "creator": "Meta",
-      "display": "13T",
-      "score": 13,
-      "delta": "+18%",
-      "url": "https://openrouter.ai/rankings#leaderboard-table"
-    },
-    {
-      "rank": 4,
       "name": "DeepSeek V4.1 Flash",
       "creator": "DeepSeek",
       "display": "11.6T",
       "score": 11.6,
-      "delta": "-8%",
+      "delta": "-7%",
+      "url": "https://openrouter.ai/rankings#leaderboard-table"
+    },
+    {
+      "rank": 4,
+      "name": "Muse Ember 1.1 (free)",
+      "creator": "Meta",
+      "display": "9.55T",
+      "score": 9.55,
+      "delta": "-34%",
       "url": "https://openrouter.ai/rankings#leaderboard-table"
     },
     {
       "rank": 5,
       "name": "GLM 5.3 Flash",
       "creator": "z-ai",
-      "display": "9.99T",
-      "score": 9.99,
-      "delta": "-30%",
+      "display": "9.17T",
+      "score": 9.17,
+      "delta": "-38%",
       "url": "https://openrouter.ai/rankings#leaderboard-table"
     },
     {
       "rank": 6,
       "name": "Claude Opus 5.5",
       "creator": "Anthropic",
-      "display": "9.14T",
-      "score": 9.14,
+      "display": "8.91T",
+      "score": 8.91,
       "delta": "-23%",
       "url": "https://openrouter.ai/rankings#leaderboard-table"
     },
@@ -63,35 +63,35 @@
       "rank": 7,
       "name": "GPT-6 Luna",
       "creator": "OpenAI",
-      "display": "8.61T",
-      "score": 8.61,
-      "delta": "+6%",
+      "display": "8.42T",
+      "score": 8.42,
+      "delta": "+0%",
       "url": "https://openrouter.ai/rankings#leaderboard-table"
     },
     {
       "rank": 8,
       "name": "Hy4 flash",
       "creator": "Tencent",
-      "display": "6.37T",
-      "score": 6.37,
-      "delta": "-13%",
+      "display": "6.34T",
+      "score": 6.34,
+      "delta": "-12%",
       "url": "https://openrouter.ai/rankings#leaderboard-table"
     },
     {
       "rank": 9,
       "name": "Kimi K3.1 Pro",
       "creator": "Moonshot AI",
-      "display": "4.61T",
-      "score": 4.61,
-      "delta": "-45%",
+      "display": "4.82T",
+      "score": 4.82,
+      "delta": "-43%",
       "url": "https://openrouter.ai/rankings#leaderboard-table"
     },
     {
       "rank": 10,
       "name": "Jev 1.13",
       "creator": "Typesafe",
-      "display": "4.26T",
-      "score": 4.26,
+      "display": "4.25T",
+      "score": 4.25,
       "delta": "+42%",
       "url": "https://openrouter.ai/rankings#leaderboard-table"
     }
