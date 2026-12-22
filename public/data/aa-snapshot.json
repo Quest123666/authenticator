@@ -2,10 +2,18 @@
   "source": "Artificial Analysis",
   "sourceUrl": "https://artificialanalysis.ai/zh/models#intelligence",
   "metric": "Intelligence Index",
-  "updatedAt": "2026-12-21T14:24:35.960Z",
+  "updatedAt": "2026-12-22T00:06:47.567Z",
   "models": [
     {
       "rank": 1,
+      "name": "Claude Opus 5.6 (Max, Default Fallback)",
+      "creator": "Anthropic",
+      "score": 64.8,
+      "display": "65",
+      "url": "https://artificialanalysis.ai/models/claude-opus-5-6"
+    },
+    {
+      "rank": 2,
       "name": "Claude Fable 5.2 (Max, Default Fallback)",
       "creator": "Anthropic",
       "score": 61.6,
@@ -13,7 +21,7 @@
       "url": "https://artificialanalysis.ai/models/claude-fable-5-2"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "name": "GPT-6.3 Astra (Max)",
       "creator": "OpenAI",
       "score": 61.5,
@@ -21,7 +29,15 @@
       "url": "https://artificialanalysis.ai/models/gpt-6-3-astra"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+      "creator": "Anthropic",
+      "score": 59.1,
+      "display": "59",
+      "url": "https://artificialanalysis.ai/models/claude-sonnet-5-6"
+    },
+    {
+      "rank": 5,
       "name": "Gemini 4 Neon (Xhigh)",
       "creator": "Google",
       "score": 59.1,
@@ -29,15 +45,7 @@
       "url": "https://artificialanalysis.ai/models/gemini-4-neon"
     },
     {
-      "rank": 4,
-      "name": "Claude Opus 5.5 (Max, Default Fallback)",
-      "creator": "Anthropic",
-      "score": 55.1,
-      "display": "55",
-      "url": "https://artificialanalysis.ai/models/claude-opus-5-5"
-    },
-    {
-      "rank": 5,
+      "rank": 6,
       "name": "Gemini 4 Carbon (High)",
       "creator": "Google",
       "score": 55.1,
@@ -45,7 +53,7 @@
       "url": "https://artificialanalysis.ai/models/gemini-4-carbon"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "name": "Gemini Helium (Xhigh)",
       "creator": "Google",
       "score": 54.8,
@@ -53,20 +61,12 @@
       "url": "https://artificialanalysis.ai/models/gemini-helium"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "GPT-6.2 Sol (Max)",
       "creator": "OpenAI",
       "score": 53.8,
       "display": "54",
       "url": "https://artificialanalysis.ai/models/gpt-6-2-sol"
-    },
-    {
-      "rank": 8,
-      "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
-      "creator": "Anthropic",
-      "score": 52,
-      "display": "52",
-      "url": "https://artificialanalysis.ai/models/claude-sonnet-5-5"
     },
     {
       "rank": 9,
