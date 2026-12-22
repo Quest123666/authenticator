@@ -2,7 +2,7 @@
   "source": "Artificial Analysis",
   "sourceUrl": "https://artificialanalysis.ai/zh/models#intelligence",
   "metric": "Intelligence Index",
-  "updatedAt": "2026-12-22T00:06:47.567Z",
+  "updatedAt": "2026-12-22T13:34:48.086Z",
   "models": [
     {
       "rank": 1,
@@ -86,7 +86,7 @@
     },
     {
       "rank": 11,
-      "name": "Kimi K3.1 Pro",
+      "name": "Kimi K3.1 Pro (Max)",
       "creator": "Kimi",
       "score": 43.1,
       "display": "43",
