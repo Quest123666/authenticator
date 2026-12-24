@@ -2,13 +2,13 @@
   "source": "Artificial Analysis",
   "sourceUrl": "https://artificialanalysis.ai/zh/models#intelligence",
   "metric": "Intelligence Index",
-  "updatedAt": "2026-12-23T22:37:22.702Z",
+  "updatedAt": "2026-12-24T05:03:39.997Z",
   "models": [
     {
       "rank": 1,
       "name": "Claude Opus 5.6 (Max, Default Fallback)",
       "creator": "Anthropic",
-      "score": 64.8,
+      "score": 65.2,
       "display": "65",
       "url": "https://artificialanalysis.ai/models/claude-opus-5-6"
     },
@@ -16,7 +16,7 @@
       "rank": 2,
       "name": "Claude Fable 5.2 (Max, Default Fallback)",
       "creator": "Anthropic",
-      "score": 61.6,
+      "score": 61.9,
       "display": "62",
       "url": "https://artificialanalysis.ai/models/claude-fable-5-2"
     },
@@ -30,25 +30,25 @@
     },
     {
       "rank": 4,
-      "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
-      "creator": "Anthropic",
-      "score": 59.1,
+      "name": "Gemini 4 Neon (Xhigh)",
+      "creator": "Google",
+      "score": 59.4,
       "display": "59",
-      "url": "https://artificialanalysis.ai/models/claude-sonnet-5-6"
+      "url": "https://artificialanalysis.ai/models/gemini-4-neon"
     },
     {
       "rank": 5,
-      "name": "Gemini 4 Neon (Xhigh)",
-      "creator": "Google",
-      "score": 59.1,
+      "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+      "creator": "Anthropic",
+      "score": 59.3,
       "display": "59",
-      "url": "https://artificialanalysis.ai/models/gemini-4-neon"
+      "url": "https://artificialanalysis.ai/models/claude-sonnet-5-6"
     },
     {
       "rank": 6,
       "name": "Gemini 4 Carbon (High)",
       "creator": "Google",
-      "score": 55.1,
+      "score": 55.3,
       "display": "55",
       "url": "https://artificialanalysis.ai/models/gemini-4-carbon"
     },
@@ -56,7 +56,7 @@
       "rank": 7,
       "name": "Gemini Helium (Xhigh)",
       "creator": "Google",
-      "score": 54.8,
+      "score": 55.3,
       "display": "55",
       "url": "https://artificialanalysis.ai/models/gemini-helium"
     },
@@ -72,7 +72,7 @@
       "rank": 9,
       "name": "GPT-6.1 Terra (Max)",
       "creator": "OpenAI",
-      "score": 47,
+      "score": 47.1,
       "display": "47",
       "url": "https://artificialanalysis.ai/models/gpt-6-1-terra"
     },
@@ -86,59 +86,59 @@
     },
     {
       "rank": 11,
-      "name": "Kimi K3.1 Pro (Max)",
-      "creator": "Kimi",
-      "score": 43.1,
+      "name": "MiniMax-M4 (Max)",
+      "creator": "MiniMax",
+      "score": 43.4,
       "display": "43",
-      "url": "https://artificialanalysis.ai/models/kimi-k3-1-pro"
+      "url": "https://artificialanalysis.ai/models/minimax-m4"
     },
     {
       "rank": 12,
-      "name": "MiniMax-M4 (Max)",
-      "creator": "MiniMax",
-      "score": 42.7,
+      "name": "Kimi K3.1 Pro (Max)",
+      "creator": "Kimi",
+      "score": 43.2,
       "display": "43",
-      "url": "https://artificialanalysis.ai/models/minimax-m4"
+      "url": "https://artificialanalysis.ai/models/kimi-k3-1-pro"
     },
     {
       "rank": 13,
       "name": "Muse Wonder (Max)",
       "creator": "Meta",
-      "score": 39.9,
+      "score": 40.3,
       "display": "40",
       "url": "https://artificialanalysis.ai/models/muse-wonder"
     },
     {
       "rank": 14,
+      "name": "DeepSeek V4.1 Flash 1214 (Max)",
+      "creator": "DeepSeek",
+      "score": 39.6,
+      "display": "40",
+      "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
+    },
+    {
+      "rank": 15,
       "name": "Qwen4 Max",
       "creator": "Alibaba",
-      "score": 39.2,
+      "score": 39.4,
       "display": "39",
       "url": "https://artificialanalysis.ai/models/qwen4-max"
     },
     {
-      "rank": 15,
-      "name": "DeepSeek V4.1 Flash 1214 (Max)",
-      "creator": "DeepSeek",
-      "score": 37.7,
-      "display": "38",
-      "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
+      "rank": 16,
+      "name": "Muse Ember 1.1 (Max)",
+      "creator": "Meta",
+      "score": 37.4,
+      "display": "37",
+      "url": "https://artificialanalysis.ai/models/muse-ember-1-1"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "GLM-5.4 (Max)",
       "creator": "Z.ai",
       "score": 37.2,
       "display": "37",
       "url": "https://artificialanalysis.ai/models/glm-5-4"
-    },
-    {
-      "rank": 17,
-      "name": "Muse Ember 1.1 (Max)",
-      "creator": "Meta",
-      "score": 37.1,
-      "display": "37",
-      "url": "https://artificialanalysis.ai/models/muse-ember-1-1"
     },
     {
       "rank": 18,
@@ -152,17 +152,17 @@
       "rank": 19,
       "name": "Amazon Ergo",
       "creator": "Amazon",
-      "score": 34.8,
+      "score": 35.1,
       "display": "35",
       "url": "https://artificialanalysis.ai/models/amazon-ergo"
     },
     {
       "rank": 20,
-      "name": "Claude Haiku 5.5 (Max)",
-      "creator": "Anthropic",
-      "score": 34.1,
+      "name": "Grok 4.7 (Xhigh)",
+      "creator": "SpaceXAI",
+      "score": 34.4,
       "display": "34",
-      "url": "https://artificialanalysis.ai/models/claude-haiku-5-5"
+      "url": "https://artificialanalysis.ai/models/grok-4-7"
     }
   ]
 }
